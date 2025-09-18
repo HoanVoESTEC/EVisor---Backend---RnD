@@ -194,3 +194,4 @@ cython_debug/
 .cursorindexingignore
 
 to_Nguyen_20250606
+*.msi
